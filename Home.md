@@ -2,8 +2,8 @@
 
 ```
 Topics:
-- [Installation](https://github.com/sapcord/snapdrop/wiki/Installation)
 ```
+- [Installation](https://github.com/sapcord/snapdrop/wiki/Installation)
 
 
 *Original version of this project: https://github.com/RobinLinus/snapdrop
