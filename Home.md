@@ -2,7 +2,7 @@
 
 ```
 Topics:
-- [Installation: ](https://github.com/sapcord/snapdrop/wiki/Installation)
+- [Installation](https://github.com/sapcord/snapdrop/wiki/Installation)
 ```
 
 
