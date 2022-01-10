@@ -7,7 +7,7 @@ cd snapdrop
 apt install nginx
 ```
 
-## NGINX without SSL:
+## NGINX without SSL
 ```
 nano /etc/nginx/sites-available/snapdrop
 
@@ -37,7 +37,7 @@ ln -us /etc/nginx/sites-available/snapdrop /etc/nginx/sites-enabled/snapdrop
 systemctl restart nginx
 ```
 
-## NGINX without SSL and domain:
+## NGINX without SSL and domain
 
 ```
 nano /etc/nginx/sites-available/default
@@ -66,7 +66,7 @@ server {
 systemctl restart nginx
 ```
 
-## NGINX with SSL:
+## NGINX with SSL
 
 ```
 nano /etc/nginx/sites-available/snapdrop
@@ -114,5 +114,5 @@ npm i
 pm2 start index.js --name Snapdrop
 ```
 
-## Done :)
-If you have any problems, please contact us via "Issues" or on Discord Jaczup#5667 (https://discord.com/users/629342482588499969)
+Done :)
+If you have any problems, please contact us via "Issues" or on Discord Jaczup#5667 (https://discord.com/users/629342482588499969[https://discord.com/users/629342482588499969])
