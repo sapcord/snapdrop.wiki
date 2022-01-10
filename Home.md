@@ -4,4 +4,5 @@ Welcome to the wiki page of project Snapdrop modified by the SAPCord team.
 # Topics
 - [Installation](https://github.com/sapcord/snapdrop/wiki/Installation)
 
-__Original version of this project: [RobinLinus/snapdrop](https://github.com/RobinLinus/snapdrop)__
+# Project
+Original version of this project: [RobinLinus/snapdrop](https://github.com/RobinLinus/snapdrop)
