@@ -1,20 +1,16 @@
-## Installation
+## Introduction
 ```
 cd /home/
 git clone https://github.com/sapcord/snapdrop.git
 cd snapdrop
-```
 
-```
 apt install nginx
 ```
 
 ## NGINX without SSL:
 ```
 nano /etc/nginx/sites-available/snapdrop
-```
 
-```
 server {
     listen 80;
 
@@ -36,9 +32,7 @@ server {
         proxy_set_header X-Forwarded-for $remote_addr;
     }
 }
-```
 
-```
 ln -us /etc/nginx/sites-available/snapdrop /etc/nginx/sites-enabled/snapdrop
 systemctl restart nginx
 ```
@@ -47,9 +41,7 @@ systemctl restart nginx
 
 ```
 nano /etc/nginx/sites-available/default
-```
 
-```
 server {
     listen 80 default_server;
     listen [::]:80 default_server;
@@ -70,9 +62,7 @@ server {
         proxy_set_header X-Forwarded-for $remote_addr;
     }
 }
-```
 
-```
 systemctl restart nginx
 ```
 
@@ -80,9 +70,7 @@ systemctl restart nginx
 
 ```
 nano /etc/nginx/sites-available/snapdrop
-```
 
-```
 server {
     listen 80;
     server_name snapdrop.example.tld;
@@ -116,9 +104,7 @@ server {
         proxy_set_header X-Forwarded-for $remote_addr;
     }
 }
-```
 
-```
 ln -us /etc/nginx/sites-available/snapdrop /etc/nginx/sites-enabled/snapdrop
 systemctl restart nginx
 ```
@@ -128,5 +114,5 @@ npm i
 pm2 start index.js --name Snapdrop
 ```
 
-Done 😀
+## Done :)
 If you have any problems, please contact us via "Issues" or on Discord Jaczup#5667 (https://discord.com/users/629342482588499969)
