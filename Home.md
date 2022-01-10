@@ -7,4 +7,4 @@ Installation: #installation
 ***
 
 
-__Original version of this project: https://github.com/RobinLinus/snapdrop
+Original version of this project: https://github.com/RobinLinus/snapdrop
