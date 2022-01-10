@@ -5,6 +5,5 @@ Topics:
 Installation: #installation
 ***
 
-***
-Original version of this project: https://github.com/RobinLinus/snapdrop
-***
+
+__Original version of this project: https://github.com/RobinLinus/snapdrop
