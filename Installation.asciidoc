@@ -9,7 +9,7 @@ cd snapdrop
 apt install nginx
 ```
 
-## #NGINX without SSL:
+## NGINX without SSL:
 ```
 nano /etc/nginx/sites-available/snapdrop
 ```
