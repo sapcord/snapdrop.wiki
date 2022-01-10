@@ -4,4 +4,4 @@
 - [Installation](https://github.com/sapcord/snapdrop/wiki/Installation)
 
 
-#### Original version of this project: https://github.com/RobinLinus/snapdrop
+#### Original version of this project: [https://github.com/RobinLinus/snapdrop](RobinLinus/snapdrop)
