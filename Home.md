@@ -1,8 +1,6 @@
 # Welcome to the wiki page of project Snapdrop modified by the SAPCord team.
 
-```
-Topics:
-```
+# Topics:
 - [Installation](https://github.com/sapcord/snapdrop/wiki/Installation)
 
 
