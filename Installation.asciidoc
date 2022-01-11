@@ -110,6 +110,8 @@ systemctl restart nginx
 ```
 
 ```
+apt install nodejs && npm
+
 npm i
 pm2 start index.js --name Snapdrop
 ```
